@@ -1,0 +1,84 @@
+            #periodictable{
+                display: grid;
+                grid-template-columns: repeat(18, 60px);
+                gap: 5px;
+            }
+
+            .element{
+                width: 60px;
+                height: 60px;
+                border: 1px solid black;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+                cursor: pointer;
+                position: absolute;
+                z-index: 2;
+                position: relative;
+                top: 0px;
+                left: 0px;
+            }
+
+            .element:hover{
+                background-color: #eee;
+            }
+
+            #elementinfo{
+                position: absolute;
+                display: none;
+                padding: 10px;
+                background-color: rgba(245,245,245,0.95);
+                border: 1px solid black;
+                border-radius: 8px;
+                font-family: Arial, Helvetica, sans-serif;
+                z-index: 100;
+                pointer-events: none;
+                width: 200px;
+            }
+
+            /*Elementlerin Renkleri*/
+
+            .alkali{
+                background-color: #ff6666;
+            }
+
+            .alkaline{
+                background-color: #ffdead;
+            }
+
+            .transition{
+                background-color: #ffc0c0;
+            }
+
+            .post-transition{
+                background-color: #cccccc;
+            }
+
+            .metalloid{
+                background-color: #cccc99;
+            }
+
+            .nonmetal{
+                background-color: #a0ffa0;
+            }
+
+            .halogen{
+                background-color: #ffff99;
+            }
+
+            .noble{
+                background-color: #c0ffff;
+            }
+
+            .lanthanide{
+                background-color: #ffbfff;
+            }
+
+            .actinide{
+                background-color: #ff99cc;
+            }
+
+            .unknown{
+                background-color: #e0e0e0;
+            }
